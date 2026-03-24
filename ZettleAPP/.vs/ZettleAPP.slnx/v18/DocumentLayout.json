@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\APP\\ZettleAPP\\ZettleAPP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|d:\\app\\zettleapp\\zettleapp\\zettleapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|solutionrelative:zettleapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|d:\\app\\zettleapp\\zettleapp\\zettleapp\\forms\\salesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|solutionrelative:zettleapp\\forms\\salesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|d:\\app\\zettleapp\\zettleapp\\zettleapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|solutionrelative:zettleapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|d:\\app\\zettleapp\\zettleapp\\zettleapp\\models\\zettleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|solutionrelative:zettleapp\\models\\zettleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|d:\\app\\zettleapp\\zettleapp\\zettleapp\\utils\\configmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|solutionrelative:zettleapp\\utils\\configmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|d:\\app\\zettleapp\\zettleapp\\zettleapp\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|solutionrelative:zettleapp\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|d:\\app\\zettleapp\\zettleapp\\zettleapp\\services\\zettleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|solutionrelative:zettleapp\\services\\zettleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|d:\\app\\zettleapp\\zettleapp\\zettleapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|solutionrelative:zettleapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|d:\\app\\zettleapp\\zettleapp\\zettleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC23721-0F80-C96E-9FF5-C8EE145FDD37}|ZettleAPP\\ZettleAPP.csproj|solutionrelative:zettleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\MainForm.cs",
+              "RelativeDocumentMoniker": "ZettleAPP\\MainForm.cs",
+              "ToolTip": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\MainForm.cs*",
+              "RelativeToolTip": "ZettleAPP\\MainForm.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:54:10.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SalesForm.cs",
+              "DocumentMoniker": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Forms\\SalesForm.cs",
+              "RelativeDocumentMoniker": "ZettleAPP\\Forms\\SalesForm.cs",
+              "ToolTip": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Forms\\SalesForm.cs",
+              "RelativeToolTip": "ZettleAPP\\Forms\\SalesForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADgvxsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:25:09.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ZettleAPP\\Models\\Product.cs",
+              "ToolTip": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Models\\Product.cs",
+              "RelativeToolTip": "ZettleAPP\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:04:05.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ZettleConfig.cs",
+              "DocumentMoniker": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Models\\ZettleConfig.cs",
+              "RelativeDocumentMoniker": "ZettleAPP\\Models\\ZettleConfig.cs",
+              "ToolTip": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Models\\ZettleConfig.cs",
+              "RelativeToolTip": "ZettleAPP\\Models\\ZettleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:03:51.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConfigManager.cs",
+              "DocumentMoniker": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Utils\\ConfigManager.cs",
+              "RelativeDocumentMoniker": "ZettleAPP\\Utils\\ConfigManager.cs",
+              "ToolTip": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Utils\\ConfigManager.cs",
+              "RelativeToolTip": "ZettleAPP\\Utils\\ConfigManager.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:04:23.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "ZettleAPP\\Services\\AuthenticationService.cs",
+              "ToolTip": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Services\\AuthenticationService.cs",
+              "RelativeToolTip": "ZettleAPP\\Services\\AuthenticationService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:04:33.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ZettleService.cs",
+              "DocumentMoniker": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Services\\ZettleService.cs",
+              "RelativeDocumentMoniker": "ZettleAPP\\Services\\ZettleService.cs",
+              "ToolTip": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Services\\ZettleService.cs",
+              "RelativeToolTip": "ZettleAPP\\Services\\ZettleService.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAKwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:04:42.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "ZettleAPP\\Services\\ProductService.cs",
+              "ToolTip": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Services\\ProductService.cs",
+              "RelativeToolTip": "ZettleAPP\\Services\\ProductService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:04:53.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Program.cs",
+              "RelativeDocumentMoniker": "ZettleAPP\\Program.cs",
+              "ToolTip": "D:\\APP\\ZettleAPP\\ZettleAPP\\ZettleAPP\\Program.cs",
+              "RelativeToolTip": "ZettleAPP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T19:02:16.343Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
